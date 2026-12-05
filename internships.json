@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "role": "Frontend Developer Intern",
+    "company": "BrightPath Labs",
+    "domain": "Web Development",
+    "mode": "Remote",
+    "location": "India",
+    "duration": "4 weeks",
+    "stipend": "Unpaid",
+    "description": "Create responsive web pages and improve user experiences using HTML, CSS and JavaScript.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Full Stack Developer Intern",
+    "company": "CodeNest Studio",
+    "domain": "Full Stack Development",
+    "mode": "Hybrid",
+    "location": "Chennai, India",
+    "duration": "6 weeks",
+    "stipend": "₹5,000 / month",
+    "description": "Build features across a web application and connect the interface to REST APIs.",
+    "skills": [
+      "HTML",
+      "JavaScript",
+      "Node.js"
+    ]
+  },
+  {
+    "id": 3,
+    "role": "Data Analyst Intern",
+    "company": "InsightSpring",
+    "domain": "Data Analytics",
+    "mode": "Remote",
+    "location": "India",
+    "duration": "8 weeks",
+    "stipend": "Unpaid",
+    "description": "Clean sample datasets, create summaries and communicate findings through charts.",
+    "skills": [
+      "Excel",
+      "Python",
+      "Data Visualization"
+    ]
+  },
+  {
+    "id": 4,
+    "role": "Python Developer Intern",
+    "company": "ByteBridge Systems",
+    "domain": "Software Development",
+    "mode": "On-site",
+    "location": "Coimbatore, India",
+    "duration": "4 weeks",
+    "stipend": "₹3,000 / month",
+    "description": "Write small Python utilities, practise debugging and document your code clearly.",
+    "skills": [
+      "Python",
+      "Git",
+      "Problem Solving"
+    ]
+  },
+  {
+    "id": 5,
+    "role": "UI/UX Design Intern",
+    "company": "PixelNorth Creative",
+    "domain": "UI/UX Design",
+    "mode": "Remote",
+    "location": "India",
+    "duration": "5 weeks",
+    "stipend": "Unpaid",
+    "description": "Design simple user flows, wireframes and accessible interface concepts.",
+    "skills": [
+      "Figma",
+      "Wireframing",
+      "Accessibility"
+    ]
+  },
+  {
+    "id": 6,
+    "role": "Machine Learning Intern",
+    "company": "NovaLearn AI",
+    "domain": "Artificial Intelligence",
+    "mode": "Hybrid",
+    "location": "Bengaluru, India",
+    "duration": "8 weeks",
+    "stipend": "₹6,000 / month",
+    "description": "Explore beginner machine-learning workflows and evaluate model results on sample data.",
+    "skills": [
+      "Python",
+      "Pandas",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": 7,
+    "role": "Backend Developer Intern",
+    "company": "APIWorks",
+    "domain": "Full Stack Development",
+    "mode": "Remote",
+    "location": "India",
+    "duration": "6 weeks",
+    "stipend": "Unpaid",
+    "description": "Develop and test REST endpoints and practise working with structured data.",
+    "skills": [
+      "Node.js",
+      "Express",
+      "SQL"
+    ]
+  },
+  {
+    "id": 8,
+    "role": "Digital Marketing Intern",
+    "company": "LaunchPad Media",
+    "domain": "Digital Marketing",
+    "mode": "On-site",
+    "location": "Chennai, India",
+    "duration": "4 weeks",
+    "stipend": "₹2,500 / month",
+    "description": "Support content planning, campaign research and basic performance reporting.",
+    "skills": [
+      "SEO",
+      "Content",
+      "Analytics"
+    ]
+  }
+]

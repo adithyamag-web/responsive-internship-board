@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore student-friendly internships by role, domain, work mode and location.">
+  <meta name="theme-color" content="#155eef">
+  <title>Internship Board | Find your next opportunity</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Internship Board home">
+        <span class="brand-mark" aria-hidden="true">IB</span>
+        <span>Internship<span class="brand-accent">Board</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#opportunities">Explore internships</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-cta" href="#opportunities">Find an internship <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> OPPORTUNITIES FOR STUDENTS</p>
+          <h1>Start your career<br><span>with the right opportunity.</span></h1>
+          <p class="hero-description">Discover internships that help you learn, build real skills and take your next step with confidence.</p>
+          <a class="primary-button" href="#opportunities">Explore opportunities <span aria-hidden="true">→</span></a>
+          <div class="hero-trust"><span aria-hidden="true">✓</span> Curated learning opportunities for students</div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a student exploring career opportunities" role="img">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-card art-card-top"><span class="art-icon">✦</span><span><b>Build skills</b><small>Learn by doing</small></span></div>
+          <div class="art-window">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <div class="window-title">Your next opportunity</div>
+            <div class="window-line long"></div><div class="window-line"></div>
+            <div class="window-pill">INTERNSHIP MATCH</div>
+            <div class="window-bars"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="art-card art-card-bottom"><span class="art-check">✓</span><span><b>Keep growing</b><small>One step at a time</small></span></div>
+          <div class="art-sparkle sparkle-one">✧</div><div class="art-sparkle sparkle-two">✦</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Board highlights">
+      <div class="container stats-inner">
+        <div><strong>Explore</strong><span>Student opportunities</span></div>
+        <div><strong>Learn</strong><span>Practical experience</span></div>
+        <div><strong>Grow</strong><span>Build your portfolio</span></div>
+      </div>
+    </section>
+
+    <section class="opportunities section-space" id="opportunities">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">FIND YOUR FIT</p><h2>Explore internships</h2><p class="section-description">Search opportunities and narrow them down by your preferred domain.</p></div>
+          <span class="results-chip" id="result-count" aria-live="polite">Loading opportunities…</span>
+        </div>
+
+        <form class="filter-panel" id="filter-form" role="search">
+          <div class="search-field">
+            <label for="search-input">Search internships</label>
+            <div class="input-wrap"><span aria-hidden="true">⌕</span><input id="search-input" name="search" type="search" placeholder="Role, company or keyword…" autocomplete="off"></div>
+          </div>
+          <div class="select-field">
+            <label for="domain-filter">Domain</label>
+            <select id="domain-filter" name="domain"><option value="all">All domains</option></select>
+          </div>
+          <div class="select-field">
+            <label for="mode-filter">Work mode</label>
+            <select id="mode-filter" name="mode"><option value="all">Any work mode</option><option value="Remote">Remote</option><option value="Hybrid">Hybrid</option><option value="On-site">On-site</option></select>
+          </div>
+          <button class="clear-button" id="clear-filters" type="button">Clear filters</button>
+        </form>
+
+        <div class="status-message" id="status-message" role="status" aria-live="polite" hidden></div>
+        <div class="internship-grid" id="internship-grid" aria-label="Internship listings" aria-busy="true"></div>
+        <div class="error-panel" id="error-panel" role="alert" hidden>
+          <div class="error-symbol" aria-hidden="true">!</div><h3>We couldn’t load the internships</h3>
+          <p>Please check your connection and try again. If you opened this page directly as a file, run it through a local web server.</p>
+          <button class="primary-button" id="retry-button" type="button">Try again</button>
+        </div>
+        <div class="empty-panel" id="empty-panel" hidden>
+          <div class="empty-symbol" aria-hidden="true">⌕</div><h3>No internships found</h3>
+          <p>Try a different keyword or clear your filters to see all opportunities.</p>
+          <button class="secondary-button" id="empty-clear" type="button">Show all internships</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-card">
+        <div><p class="eyebrow">YOUR NEXT STEP STARTS HERE</p><h2>Small steps lead to big opportunities.</h2><p>Use each internship to explore a field, practise your skills and create work you can proudly add to your portfolio.</p></div>
+        <a href="#opportunities" class="secondary-button">Browse opportunities <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">IB</span><span>Internship<span class="brand-accent">Board</span></span></a><p>Demo project created for learning and portfolio practice.</p><span>© <span id="current-year"></span> Internship Board</span></div></footer>
+</body>
+</html>
